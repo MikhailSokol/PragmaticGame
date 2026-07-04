@@ -1,0 +1,25 @@
+@use "variables" as *;
+
+.search {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 30%;
+    background: var(--color-header-search);
+    border-radius: 10px;
+    height: 100%;
+    padding: 0 20px;
+
+    &__title {
+        @include text-semibold;
+        color: var(--color-text-regulary);
+    }
+
+    &__wrapper {
+       display: flex;
+       justify-content: space-between;
+       gap: 10px;
+       width: 100%;
+    }
+}

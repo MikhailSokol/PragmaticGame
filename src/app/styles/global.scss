@@ -1,0 +1,36 @@
+@use "variables" as *;
+
+@import url('https://googleapis.com');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: 0;
+    background: none;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background: var(--color-primary);
+    overflow-x: hidden;
+}
+
+
+:root {
+
+    --color-primary: #{$color-primary};
+
+    --color-header-filter: #{$color-header-filter};
+    --color-header-search: #{$color-header-search};
+
+    --color-accent: #{$color-accent};
+    --color-stroke: #{$color-stroke};
+
+    --color-text-regulary: #{$color-text-regulary};
+    --color-text-second: #{$color-text-second};
+    --color-text-search: #{$color-text-search};
+
+    --color-logo: #{$color-logo};
+
+}

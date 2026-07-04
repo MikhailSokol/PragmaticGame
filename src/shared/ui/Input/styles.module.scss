@@ -1,0 +1,21 @@
+@use "variables" as *;
+
+.container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+    height: 40px;
+    border: 1px solid var(--color-stroke);
+    width: 100%;
+
+    input {
+        outline: none;
+        height: 100%;
+        width: 100%;
+        @include text-semibold;
+        color: var(--color-text-search);
+
+    }
+
+}

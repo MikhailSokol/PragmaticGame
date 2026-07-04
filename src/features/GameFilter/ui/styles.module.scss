@@ -1,0 +1,17 @@
+@use "variables" as *;
+
+.filters {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    width: 70%;
+    background: var(--color-header-filter);
+    border-radius: 10px;
+    height: 100%;
+    padding: 0 20px;
+
+    &_title {
+        @include text-bold;
+        color: var(--color-text-regulary);
+    }
+}

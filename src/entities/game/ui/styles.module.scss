@@ -1,0 +1,34 @@
+@use "variables" as *;
+
+.card {
+    width: 100%;
+    position: relative;
+
+    img {
+        width: 100%;
+        height: 118px;
+        object-fit: cover;
+
+        &:hover {
+            transform: scale(1.1);
+            transition: 0.3s;
+            cursor: pointer;
+        }
+    }
+
+    &_title {
+        @include text-base;
+        color: var(--color-text-regulary);
+        margin-top: 10px;
+    }
+
+    &__loader {
+        color: white;
+        position: absolute;
+        width: 100%;
+        z-index: 5;
+        text-align: center;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+}
